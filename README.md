@@ -1,6 +1,6 @@
 # ⚙️ Servers Setup Script
 
-> **One-command environment setup for Android ROM building, kernel compilation, and Android development** — works on any Debian/Ubuntu-based system.
+**One-command environment setup for Android ROM building, kernel compilation, and Android development** — works on any Debian/Ubuntu-based system.
 
 ---
 
