@@ -93,7 +93,7 @@ run_update
 
 install_pkgs "Build Tools" \
     build-essential make ninja-build cmake automake autoconf \
-    gcc g++ binutils bison flex bc gawk gperf ccache pkg-config
+    gcc g++ binutils bison flex repo bc gawk gperf ccache pkg-config
 
 install_pkgs "Clang / LLVM" \
     clang lld llvm clang-11
